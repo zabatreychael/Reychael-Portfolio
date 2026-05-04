@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reychael Anne Portfolio</title>
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <nav>
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#about" class="nav-link">About me</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <section id="home" class="hero show">
+      <h1>Reychael Anne S. Zabat</h1>
+      <p style="color:#64748b; margin-top:10px;">
+  Based in the Philippines • Available for freelance & full-time work
+</p>
+      <p class="subtitle">
+        I design and build clean, user-focused digital experiences.
+      </p>
+      <a href="#projects" class="btn">View Work</a>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Work</h2>
+
+      <div class="grid">
+        <div
+          class="card"
+          onclick="
+            openModal('E-commerce UI', 'Modern shopping design', 'Figma, React')
+          "
+        >
+          <img src="https://picsum.photos/400/300?1" />
+          <div class="card-content">
+            <h3>E-commerce UI</h3>
+            <p>
+              Designed a clean and user-friendly shopping interface focused on
+              improving product discovery and checkout flow.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          onclick="
+            openModal('Dashboard UX', 'Enterprise redesign', 'Figma, CSS')
+          "
+        >
+          <img src="https://picsum.photos/400/300?2" />
+          <div class="card-content">
+            <h3>Dashboard UX</h3>
+            <p>
+              Redesigned an internal dashboard to improve usability, navigation,
+              and overall user efficiency.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="card"
+          onclick="openModal('SMM Campaign', 'Branding visuals', 'Photoshop')"
+        >
+          <img src="https://picsum.photos/400/300?3" />
+          <div class="card-content">
+            <h3>SMM Campaign</h3>
+            <p>
+              Created visual assets and branding for social media campaigns to
+              enhance engagement and brand consistency.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-study">
+      <h2>Case Study</h2>
+
+      <div class="case">
+        <h3>E-commerce Platform Redesign</h3>
+
+        <p>
+          <strong>Overview</strong><br />
+          Redesigned a modern e-commerce interface focused on improving
+          usability and conversion flow.
+        </p>
+
+        <p>
+          <strong>Problem</strong><br />
+          Users experienced friction during product browsing and checkout,
+          leading to drop-offs and inefficient navigation.
+        </p>
+
+        <p>
+          <strong>Approach</strong><br />
+          Conducted UI audit and simplified the layout by restructuring product
+          categories, improving visual hierarchy, and reducing unnecessary steps
+          in checkout.
+        </p>
+
+        <p>
+          <strong>Solution</strong><br />
+          Designed a clean, responsive interface with clear CTAs, improved
+          spacing, and consistent component design.
+        </p>
+
+        <p>
+          <strong>My Role</strong><br />
+          UI/UX Design and Frontend Development
+        </p>
+
+        <p>
+          <strong>Tools</strong><br />
+          Figma, HTML, CSS, JavaScript
+        </p>
+
+        <img src="https://picsum.photos/800/400?random=10" />
+
+        <p>
+          <strong>Outcome</strong><br />
+          Delivered a more intuitive user experience with improved navigation
+          clarity and a streamlined checkout flow.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Figma</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Photoshop</span>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+
+      <p>
+        I am a Web Designer and Frontend Developer with experience in designing
+        and building modern digital interfaces. Currently working at Accenture,
+        I focus on creating clean, user-centered solutions that balance design
+        and functionality.
+      </p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+
+      <p><strong>Email:</strong> zabatreychael@gmail.com</p>
+      <p><strong>Phone:</strong> +63 945 607 2070</p>
+
+      <form action="https://formspree.io/f/maqvevbk" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <div id="modal" class="modal" onclick="closeModal()">
+      <div class="modal-content" id="modal-content"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
